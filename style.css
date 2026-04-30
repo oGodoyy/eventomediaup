@@ -1,0 +1,172 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* melhora alinhamento */
+    padding: 20px;
+    background: #120024;
+}
+.cronograma-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #1a0033;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+    text-align: left;
+}
+
+.cronograma-box p {
+    margin: 10px 0;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.cronograma-box p:last-child {
+    border-bottom: none;
+}
+
+.cronograma-box strong {
+    color: #a855f7;
+}
+header h1 {
+    color: #a855f7;
+}
+
+/* NAV */
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #1a0033, #000);
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #c084fc;
+}
+
+.logo {
+    height: 120px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+/* BOTÃO */
+.btn {
+    background: #a855f7;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1a0033;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #2a0050;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BOTÃO FORM */
+button {
+    background: #a855f7;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #9333ea;
+}
+
+/* CHATBOT */
+.chatbox {
+    max-width: 400px;
+    margin: auto;
+    background: #1a0033;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#chat-log {
+    height: 150px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #120024;
+    text-align: center;
+    padding: 20px;
+}

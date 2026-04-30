@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaUp - Cresça nas Redes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="imagem2.png.png" alt="Logo MediaUp" class="logo">
+    </div>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#formulario">Contato</a>
+        <a href="#chatbot">Chatbot</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Aprenda a crescer nas redes sociais</h2>
+    <p>Domine estratégias de conteúdo e transforme sua presença digital</p>
+    <a href="#formulario" class="btn">Começar Agora</a>
+</section>
+
+<section id="sobre">
+    <h2>Sobre a MediaUp</h2>
+    <p>
+        A MediaUp nasceu para ajudar jovens a desenvolver habilidades no mundo digital.
+        Ensinamos estratégias práticas de criação de conteúdo, crescimento e posicionamento nas redes sociais.
+    </p>
+</section>
+<section id="cronograma">
+    <h2>Cronograma do Evento</h2>
+
+    <div class="cronograma-box">
+        <p><strong>09h</strong> — Palestra sobre crescimento no Instagram e TikTok</p>
+        <p><strong>11h</strong> — Oficina de edição de vídeos</p>
+        <p><strong>14h</strong> — Branding pessoal e identidade digital</p>
+        <p><strong>16h</strong> — Networking entre criadores de conteúdo</p>
+        <p><strong>18h</strong> — Encerramento</p>
+    </div>
+</section>
+<section id="servicos">
+    <h2>O que você vai aprender</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Criação de Conteúdo</h3>
+            <p>Aprenda a criar posts que engajam e viralizam.</p>
+        </div>
+
+        <div class="card">
+            <h3>Estratégia Digital</h3>
+            <p>Planeje seu crescimento nas redes sociais.</p>
+        </div>
+
+        <div class="card">
+            <h3>Monetização</h3>
+            <p>Transforme seguidores em renda.</p>
+        </div>
+    </div>
+</section>
+
+<section id="formulario">
+    <h2>Entre em contato</h2>
+
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Como podemos te ajudar?"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<section id="chatbot">
+    <h2>Chatbot</h2>
+
+    <div class="chatbox">
+        <div id="chat-log"></div>
+        <input type="text" id="user-input" placeholder="Digite sua mensagem...">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MediaUp - Todos os direitos reservados</p>
+</footer>
+
+<script>
+function sendMessage() {
+    const input = document.getElementById("user-input");
+    const chatLog = document.getElementById("chat-log");
+
+    if (input.value.trim() !== "") {
+
+        const userMessage = document.createElement("p");
+        userMessage.textContent = "Você: " + input.value;
+        chatLog.appendChild(userMessage);
+
+        const botMessage = document.createElement("p");
+        botMessage.textContent = "MediaUp: Em breve um especialista vai te responder!";
+        chatLog.appendChild(botMessage);
+
+        input.value = "";
+    }
+}
+</script>
+
+</body>
+</html>
